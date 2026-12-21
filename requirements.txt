@@ -101,7 +101,7 @@ cffi==1.15.1
 # --- imaging and geometry ----------------------------------------------------
 # conda `py-opencv=4.6.0` -> PyPI `opencv-python`, which uses four-component
 # versions; 4.6.0.66 is the only 4.6.0.* release.
-opencv-python==4.6.0.66
+opencv-python==4.8.1.78
 scikit-image==0.19.3
 imageio==2.22.0
 imageio-ffmpeg==0.4.7
