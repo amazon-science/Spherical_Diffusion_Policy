@@ -4,4 +4,4 @@
 #
 # ruff is NOT listed here: the lint job installs it directly so that a ruff
 # release cannot change the test environment's resolution.
-pytest==8.3.3
+pytest==9.0.3
