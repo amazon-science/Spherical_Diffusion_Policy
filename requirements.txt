@@ -86,7 +86,7 @@ escnn==1.0.11
 hydra-core==1.2.0
 einops==0.4.1
 zarr==2.12.0
-numcodecs==0.10.2
+numcodecs==0.15.2
 h5py==3.7.0
 dill==0.3.5.1
 
